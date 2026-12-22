@@ -30,5 +30,10 @@ public abstract class Vehicle {
         System.out.println("Brand: " + brand);
         System.out.println("Year: " + year);
     }
+public String getBrand() {
+    return brand;
 }
-
+public int getYear() {
+    return year;
+}
+}
